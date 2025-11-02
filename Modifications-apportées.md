@@ -1,0 +1,1 @@
+A ce stade du projet (Version Alpha), il n'y a pas de modification majeure ou mineure apportée depuis la présentation du projet du 07 octobre.
