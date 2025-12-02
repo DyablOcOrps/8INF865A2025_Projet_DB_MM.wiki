@@ -1,1 +1,1 @@
-A ce stade du projet (Version Alpha), il n'y a pas de modification majeure ou mineure apportée depuis la présentation du projet du 07 octobre.
+A ce stade du projet (Version Beta), il y a eu des modifications majeures comme le fait que la messagerie ne soit plus d'actualité et pareil pour l'authentification par un expert. Sinon il n'y a pas eu de modifications mineures depuis la présentation de l'alpha.
