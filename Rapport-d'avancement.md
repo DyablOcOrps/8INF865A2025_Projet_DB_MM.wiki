@@ -18,6 +18,15 @@
 ---
 
 # Version Beta
+- Création de l'UI finale
+- Création de la base de donnée
+- Implémentation de la navigation en fonction des catégories (sur la page d'accueil).
+- Implémentation de la base de donnée.
+- Implémentation de la gestion des œuvres postés (page d'accueil) 
+- Implémentation de l'authentification.
+
+## Ce qu'il reste à faire 
+- Peaufinage du texte et de l'implémentation dans le code
 
 --- 
 
