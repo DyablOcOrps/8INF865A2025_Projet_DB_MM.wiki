@@ -27,6 +27,7 @@
 
 ## Ce qu'il reste à faire 
 - Peaufinage du texte et de l'implémentation dans le code
+- On peut voir les oeuvres des autres utilisateurs
 
 --- 
 
